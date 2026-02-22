@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+.env
+
+# Project specific
+inputs/*
+!inputs/.gitkeep
+!inputs/*.py
+outputs/*
+!outputs/.gitkeep
+completed/*
+!completed/.gitkeep
+*.log
+*_log.txt
+toc_dump.txt
+*.m4b
+*.pdf
+*.epub
+*.wav
+ffmetadata.txt
+files.txt
+
+# Editor
+.vscode/
+.idea/

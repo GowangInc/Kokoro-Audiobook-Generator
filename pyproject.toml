@@ -1,0 +1,35 @@
+[project]
+name = "audio-book-maker"
+version = "0.1.0"
+description = "Kokoro Audiobook Generator"
+requires-python = ">=3.10"
+dependencies = [
+    "kokoro",
+    "pypdf",
+    "nltk",
+    "soundfile",
+    "numpy",
+    "scipy",
+    "tqdm",
+    "hf_transfer",
+    "torch==2.5.1+cu121",
+    "torchvision==0.20.1+cu121",
+    "torchaudio==2.5.1+cu121",
+    "pydub>=0.25.1",
+    "pip>=25.3",
+    "pillow>=12.1.0",
+    "ebooklib>=0.18",
+    "beautifulsoup4>=4.12.3",
+    "lxml>=5.1.0",
+]
+
+# This section tells uv where to find the GPU versions
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+torchvision = { index = "pytorch" }
+torchaudio = { index = "pytorch" }
